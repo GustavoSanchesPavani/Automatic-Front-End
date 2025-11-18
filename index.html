@@ -1,0 +1,379 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Automatic Premium – Serviços Automotivos</title>
+    
+    <!-- 
+      SUGESTÕES DE SEO
+      
+      --- PÁGINA HOME ---
+      <meta name="description" content="Oficina premium especializada em diagnóstico e reparo de transmissão automática para carros nacionais e importados. Atendimento transparente e garantia de serviço.">
+      <title>Automatic Premium | Especialista em Câmbio Automático em Peruíbe, SP</title>
+      
+      --- PÁGINA SOBRE ---
+      <meta name="description" content="Conheça a história e os valores da Automatic Premium, sua oficina de confiança para câmbio automático em Peruíbe.">
+      <title>Sobre Nós | Automatic Premium</title>
+
+      --- PÁGINA SERVIÇOS ---
+      <meta name="description" content="Oferecemos diagnóstico com scanner, manutenção preventiva e reparos especializados em transmissão automática. Agende seu serviço.">
+      <title>Serviços de Câmbio Automático | Automatic Premium</title>
+    -->
+    
+    <!-- Importação do Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Link para a folha de estilos externa -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 
+      Cabeçalho do site
+      - Contém a barra superior com informações de contato, o logo, e a navegação principal.
+      - O menu de navegação se adapta para dispositivos móveis.
+      - A cor de fundo é personalizada e ele some suavemente ao rolar a página.
+    -->
+    <header id="cabecalho-principal" class="cabecalho">
+        <div class="cabecalho-barra-superior">
+            <div class="container-principal cabecalho-barra-superior-conteudo">
+                <div class="cabecalho-barra-superior-links">
+                    <a href="#">Automatic Premium – Serviços Automotivos</a>
+                </div>
+                <div class="cabecalho-barra-superior-contato">
+                    <a href="tel:13991681274"><i class="fab fa-whatsapp" style="margin-right: 0.5rem;"></i>(13) 99168-1274</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-principal cabecalho-principal">
+            <a href="#" class="logo">
+                <svg width="50" height="35" viewBox="0 0 60 40" class="logo-svg">
+                    <path d="M10 20 Q20 0 30 20 T50 20" stroke="currentColor" fill="none" stroke-width="4" stroke-linecap="round"></path>
+                    <path d="M0 25 H60" stroke="#1f2937" fill="none" stroke-width="3"></path>
+                </svg>
+                <div class="logo-texto">
+                    <span class="nome-principal">Automatic</span>
+                    <span class="subtitulo">PREMIUM</span>
+                </div>
+            </a>
+
+            <div class="cabecalho-principal-info">
+                <div class="info-localizacao">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <p class="endereco">Av. Padre Anchieta, 4194, Peruíbe, SP</p>
+                        <p class="horario">SEG-SEX 8:00AM - 6:00PM</p>
+                    </div>
+                </div>
+                <a href="#" class="botao">AGENDAR DIAGNÓSTICO</a>
+            </div>
+            
+            <button id="botao-menu-mobile" class="botao-menu-mobile" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <nav class="navegacao">
+            <div class="container-principal navegacao-links">
+                <a href="#">INÍCIO</a>
+                <a href="#">SOBRE NÓS</a>
+                <a href="#">SERVIÇOS</a>
+                <a href="#">DIFERENCIAIS</a>
+                <a href="#">DEPOIMENTOS</a>
+                <a href="#">CONTATO</a>
+            </div>
+        </nav>
+        
+        <div id="menu-mobile" class="menu-mobile">
+            <a href="#">INÍCIO</a>
+            <a href="#">SOBRE NÓS</a>
+            <a href="#">SERVIÇOS</a>
+            <a href="#">DIFERENCIAIS</a>
+            <a href="#">DEPOIMENTOS</a>
+            <a href="#">CONTATO</a>
+            <a href="#" class="botao">AGENDAR DIAGNÓSTICO</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- 
+          Seção "Herói"
+          - A primeira coisa que o usuário vê. Contém a imagem principal de fundo e a chamada para ação (CTA).
+        -->
+        <section class="secao-heroi" style="background-image: url('https://picsum.photos/seed/mechanicshop/1920/1080')">
+            <div class="secao-heroi-overlay"></div>
+            <div class="secao-heroi-conteudo">
+                <h1>A Vanguarda em Câmbio Automático</h1>
+                <p>Precisão, tecnologia e confiança para veículos nacionais e importados em Peruíbe, SP.</p>
+                <a href="#" class="botao">AGENDAR DIAGNÓSTICO PRECISO</a>
+            </div>
+        </section>
+
+        <!-- 
+          Wrapper do Conteúdo Principal
+          - Este contêiner cria o efeito de sobreposição sobre a imagem do herói.
+        -->
+        <div class="conteudo-principal-wrapper">
+            <!-- 
+              Seção "Sobre Nós"
+              - Apresenta a oficina, com textos, botões e imagens.
+            -->
+            <section class="secao secao-sobre container-principal">
+                <h2 class="titulo-secao">Paixão por Mecânica,<br/> Devoção à Excelência.</h2>
+                
+                <div class="secao-sobre-texto">
+                    <p>Nascida da paixão por automóveis e da busca incessante por soluções de alta complexidade, a Automatic Premium se consolidou como a principal referência em transmissões automáticas em Peruíbe. Somos mais que uma oficina; somos um centro de excelência técnica dedicado a cuidar do coração do seu veículo.</p>
+                    <p>Nossa missão é oferecer um serviço de diagnóstico e reparo de câmbio automático com um padrão de qualidade inigualável, pautado na transparência total e na satisfação do cliente. Valorizamos a confiança, a precisão técnica e a comunicação clara em cada etapa do processo.</p>
+                </div>
+                
+                <div class="secao-sobre-botoes">
+                    <a href="#" class="botao-contorno">CONHEÇA NOSSA HISTÓRIA</a>
+                    <a href="#" class="botao">FALE COM UM ESPECIALISTA</a>
+                </div>
+
+                <div class="secao-sobre-imagens">
+                    <img src="https://picsum.photos/seed/carrepair/400/300" alt="Carro sendo reparado" />
+                    <img src="https://picsum.photos/seed/autoshop/400/300" alt="Exterior da oficina" />
+                    <img src="https://picsum.photos/seed/enginecheck/400/300" alt="Mecânico verificando motor" />
+                </div>
+            </section>
+
+            <!-- 
+              Seção "Espaço para Cliente"
+              - Mostra as comodidades oferecidas na oficina.
+            -->
+            <div class="secao-comodidades-wrapper">
+                <div class="secao secao-comodidades container-principal">
+                    <div class="comodidades-titulo-wrapper">
+                        <h2 class="comodidades-titulo">Nosso Espaço para Clientes</h2>
+                    </div>
+                    <div class="comodidades-container">
+                        <div class="comodidade-item">
+                            <i class="fas fa-wifi"></i>
+                            <p>Wi-Fi Grátis</p>
+                        </div>
+                        <div class="comodidade-item">
+                            <i class="fas fa-couch"></i>
+                            <p>Sala de Espera</p>
+                        </div>
+                        <div class="comodidade-item">
+                            <i class="fas fa-coffee"></i>
+                            <p>Café e Bebidas</p>
+                        </div>
+                        <div class="comodidade-item">
+                            <i class="fas fa-mobile-alt"></i>
+                            <p>Acompanhamento Digital</p>
+                        </div>
+                        <div class="comodidade-item">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                            <p>Orçamento Transparente</p>
+                        </div>
+                        <div class="comodidade-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <p>Garantia Premium</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 
+              Seção "Depoimentos"
+              - Mostra avaliações de clientes de forma interativa (slider).
+            -->
+            <section class="secao secao-depoimentos container-principal">
+                <div>
+                    <p class="subtitulo-secao">A VOZ DE NOSSOS CLIENTES</p>
+                    <h2 class="titulo-secao">Confiança que se Vê nos Detalhes</h2>
+                </div>
+
+                <div class="depoimento-card">
+                    <div class="depoimento-imagem-wrapper">
+                        <img id="depoimento-imagem" src="https://picsum.photos/seed/customer0/600/400" alt="Cliente satisfeito" />
+                    </div>
+                    <div class="depoimento-conteudo">
+                        <i class="fas fa-quote-left"></i>
+                        <p id="depoimento-texto" class="texto"></p>
+                        <p id="depoimento-autor" class="autor"></p>
+                        <div class="estrelas">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <div class="depoimento-controles">
+                            <button id="depoimento-anterior" aria-label="Depoimento anterior"><i class="fas fa-chevron-left"></i></button>
+                            <button id="depoimento-proximo" aria-label="Próximo depoimento"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 
+              Seção "Cuidados Automotivos Abrangentes"
+              - Apresenta os principais serviços de forma visual.
+            -->
+            <section class="secao secao-cuidados container-principal">
+                <div style="text-align: center;">
+                    <p class="subtitulo-secao">SERVIÇOS COMPLETOS</p>
+                    <h2 class="titulo-secao">Cuidados Automotivos Abrangentes</h2>
+                    <p>Soluções de alta performance que vão além do câmbio automático, mantendo o padrão de qualidade que seu veículo merece.</p>
+                </div>
+                <div class="cuidados-grid-cards">
+                    <div class="cuidado-card">
+                        <img src="https://picsum.photos/seed/transmission/400/300" alt="Reparo de Câmbio Automático" />
+                        <h3>Câmbio Automático</h3>
+                    </div>
+                    <div class="cuidado-card">
+                        <img src="https://picsum.photos/seed/scanner/400/300" alt="Diagnóstico Eletrônico" />
+                        <h3>Diagnóstico Eletrônico</h3>
+                    </div>
+                    <div class="cuidado-card">
+                        <img src="https://picsum.photos/seed/oilchange/400/300" alt="Manutenção Preventiva" />
+                        <h3>Manutenção Preventiva</h3>
+                    </div>
+                    <div class="cuidado-card">
+                        <img src="https://picsum.photos/seed/engineparts/400/300" alt="Injeção e Ignição" />
+                        <h3>Injeção e Ignição</h3>
+                    </div>
+                    <div class="cuidado-card">
+                        <img src="https://picsum.photos/seed/brakes/400/300" alt="Freios e Suspensão" />
+                        <h3>Freios e Suspensão</h3>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 
+              Seção "Diferenciais"
+              - Apresenta os diferenciais da oficina.
+            -->
+            <section class="secao secao-diferenciais container-principal">
+                <div class="diferenciais-grid">
+                    <div class="diferenciais-imagem">
+                        <img src="https://picsum.photos/seed/expertmechanic/500/600" alt="Mecânico experiente trabalhando em um motor" />
+                    </div>
+                    <div>
+                        <p class="subtitulo-secao">POR QUE ESCOLHER</p>
+                        <h2 class="titulo-secao">Automatic Premium?</h2>
+                        <div class="caracteristicas-grid">
+                            <div class="caracteristica-item">
+                                <h3>Diagnóstico de Ponta</h3>
+                                <p>Utilizamos scanners profissionais para um diagnóstico preciso, identificando a causa raiz do problema com eficiência.</p>
+                            </div>
+                            <div class="caracteristica-item">
+                                <h3>Transparência Total</h3>
+                                <p>Você acompanha cada passo do serviço. Enviamos fotos e vídeos via WhatsApp, explicando o processo.</p>
+                            </div>
+                            <div class="caracteristica-item">
+                                <h3>Especialistas em Câmbio Automático</h3>
+                                <p>Foco total e expertise em transmissões automáticas de veículos nacionais e importados.</p>
+                            </div>
+                            <div class="caracteristica-item">
+                                <h3>Garantia de Qualidade</h3>
+                                <p>Todos os nossos serviços possuem garantia, assegurando sua tranquilidade e a performance do seu veículo.</p>
+                            </div>
+                        </div>
+                        <a href="#" class="botao">AGENDAR DIAGNÓSTICO</a>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- 
+              Seção "Reparos Especializados"
+              - Destaca a expertise em diferentes tipos de veículos.
+            -->
+            <section class="secao-reparos-especializados">
+                <div class="container-principal reparos-conteudo">
+                    <h2 class="titulo-secao">Tecnologia e Expertise<br/>para Cada Marca e Modelo</h2>
+                    <p>NACIONAIS | IMPORTADOS</p>
+                    <div class="reparos-imagem">
+                        <img src="https://herehost.com.br/automatic/wp-content/uploads/2025/11/raio-x-carros.png" alt="Raio-x de vários carros mostrando suas partes internas" />
+                    </div>
+                </div>
+                <div class="reparos-fundo-azul"></div>
+            </section>
+        </div>
+    </main>
+    
+    <!-- 
+      Rodapé do site
+      - Contém chamada para ação, informações de contato e copyright.
+    -->
+    <footer class="rodape">
+        <div class="rodape-chamada-acao">
+            <h2>Seu carro merece o cuidado de um especialista.</h2>
+            <a href="#" class="botao">AGENDAR DIAGNÓSTICO</a>
+        </div>
+        <div class="rodape-principal">
+            <div class="container-principal rodape-principal-grid">
+                <div class="logo-wrapper">
+                    <a href="#" class="logo">
+                        <svg width="50" height="35" viewBox="0 0 60 40" class="logo-svg">
+                            <path d="M10 20 Q20 0 30 20 T50 20" stroke="currentColor" fill="none" stroke-width="4" stroke-linecap="round"></path>
+                            <path d="M0 25 H60" stroke="#1f2937" fill="none" stroke-width="3"></path>
+                        </svg>
+                        <div class="logo-texto">
+                            <span class="nome-principal">Automatic</span>
+                            <span class="subtitulo">PREMIUM</span>
+                        </div>
+                    </a>
+                </div>
+                <div>
+                    <h3>Contato:</h3>
+                    <a href="tel:13991681274" class="telefone">(13) 99168-1274</a><br/>
+                    <a href="tel:13991988709" class="telefone">(13) 99198-8709</a>
+                </div>
+                <div>
+                    <h3>Endereço:</h3>
+                    <p>Av. Padre Anchieta, 4194</p>
+                    <p>Nova Peruíbe, Peruíbe - SP</p>
+                </div>
+                <div>
+                    <h3>Problemas para nos encontrar?</h3>
+                    <a href="#" class="botao-contorno">VER NO MAPA</a>
+                </div>
+            </div>
+        </div>
+        <div class="rodape-copyright">
+            <p>&copy; 2024 Automatic Premium. Todos os Direitos Reservados.</p>
+        </div>
+    </footer>
+
+    <!-- 
+      Widget de Chat
+      - Elemento flutuante para interação rápida com o usuário.
+    -->
+    <div class="widget-chat-wrapper">
+        <div id="widget-chat-janela" class="widget-chat-janela">
+            <div class="widget-chat-cabecalho">
+                <h3>Fale com um Especialista</h3>
+                <button id="widget-chat-botao-fechar" aria-label="Fechar chat">&times;</button>
+            </div>
+            <div class="widget-chat-conteudo">
+                <p>Deixe seus dados e retornaremos para agendar seu diagnóstico.</p>
+                <form class="widget-chat-form">
+                    <div class="form-grupo-com-icone">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Nome" required />
+                    </div>
+                     <div class="form-grupo-com-icone">
+                        <i class="fab fa-whatsapp"></i>
+                        <input type="tel" placeholder="WhatsApp" required />
+                    </div>
+                    <div class="form-grupo-com-icone">
+                        <i class="fas fa-car"></i>
+                        <input type="text" placeholder="Modelo do Carro" />
+                    </div>
+                    <button type="submit" class="botao">Solicitar Contato</button>
+                </form>
+            </div>
+        </div>
+        <button id="widget-chat-botao-abrir" class="widget-chat-botao-abrir" aria-label="Abrir chat">
+            <i class="fab fa-whatsapp"></i>
+        </button>
+    </div>
+
+    <!-- Link para o script externo -->
+    <script src="script.js" defer></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
